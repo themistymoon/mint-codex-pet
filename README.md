@@ -6,16 +6,6 @@ contract.
 
 ![Mint animation contact sheet](docs/mint-contact-sheet.png)
 
-## Highlights
-
-- Polished chibi anime-sticker interpretation of Mint
-- Teal cat-ear hairstyle, pink accent streak, bell collar, monochrome
-  outfit, and cat-camera pouch
-- Nine standard Codex animation states
-- Sixteen clockwise look directions
-- Transparent, edge-despilled WebP spritesheet
-- Validated 8 × 11 v2 atlas with no structural warnings
-
 ## Install
 
 1. Download or clone this repository.
